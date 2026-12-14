@@ -1,6 +1,6 @@
 # DSA Semester Project: Tic Tac Toe (C++)
 
-**Student:** Muhammad Rehan (INFT251103046)
+**Student:**Hadia Tabassum (INFT251103038)
 
 ## Data structures used
 - 2D array: game board

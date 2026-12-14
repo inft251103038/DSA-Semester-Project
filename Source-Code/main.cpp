@@ -1,5 +1,5 @@
 // DSA Semester Project: Tic Tac Toe
-// Muhammad Rehan (INFT251103046)
+// Hadia Tabassum (INFT251103038)
 // Data structures: 2D Array, Stack, Circular Queue, Linked List
 #include <iostream>
 #include <string>

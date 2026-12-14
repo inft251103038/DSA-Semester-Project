@@ -1,0 +1,8 @@
+Program run kar ke ye screenshots is folder mein save karein:
+1-menu.png      : main menu
+2-move.png      : board with X and O
+3-undo.png      : U dabane ke baad
+4-invalid.png   : taken box ya wrong key
+5-winner.png    : player wins
+6-draw.png      : game draw
+7-history.png   : match history
